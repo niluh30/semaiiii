@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEMAI - Tumbuh Bersama Petani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ANIMASI EMOJI PERTANIAN -->
+<div class="falling-emojis">
+    <span>🌿</span>
+    <span>🍃</span>
+    <span>🌱</span>
+    <span>🌾</span>
+    <span>🥬</span>
+    <span>🍀</span>
+    <span>🌿</span>
+    <span>🪴</span>
+    <span>🍃</span>
+    <span>🌱</span>
+    <span>🌾</span>
+    <span>🍀</span>
+    <span>🌿</span>
+    <span>🥬</span>
+    <span>🍃</span>
+</div>
+<header>
+    <div class="navbar">
+      <button onclick="showOrders()" class="cart-button">
+    📋 Data Pesanan
+</button>
+        <div class="logo">🌱 SEMAI</div>
+
+        <input type="text" id="searchInput"
+        placeholder="Cari produk pertanian...">
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Keranjang
+            <span id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Selamat Datang di SEMAI 🌿</h1>
+        <h2>Tumbuh Bersama Petani</h2>
+        <p>
+            Temukan berbagai produk pertanian segar,
+            berkualitas, dan langsung dari petani.
+        </p>
+        <a href="#produk" class="hero-button">Belanja Sekarang</a>
+    </div>
+</section>
+
+<section class="category">
+    <h2>Etalase Produk 🌿</h2>
+
+    <div class="category-list">
+
+        <button onclick="filterCategory('Semua')">
+            🛍️ Semua
+        </button>
+
+        <button onclick="filterCategory('Sayuran')">
+            🥬 Sayur
+        </button>
+
+        <button onclick="filterCategory('Buah')">
+            🍎 Buah
+        </button>
+
+        <button onclick="filterCategory('Beras')">
+            🌾 Beras
+        </button>
+
+        <button onclick="filterCategory('Alat Panen')">
+            🚜 Alat Panen
+        </button>
+
+        <button onclick="filterCategory('Bibit')">
+            🌱 Bibit
+        </button>
+
+        <button onclick="filterCategory('Pupuk')">
+            🌿 Pupuk
+        </button>
+
+    </div>
+</section>
+
+<section class="products" id="produk">
+    <h2>Produk Pilihan</h2>
+
+    <div class="product-list" id="productList"></div>
+</section>
+
+<section class="cart-section" id="cartSection">
+    <h2>🛒 Keranjang Belanja</h2>
+    <div id="cartItems"></div>
+    <h3 id="cartTotal">Total: Rp0</h3>
+    <button class="checkout-button" onclick="goCheckout()">
+        Lanjutkan Checkout
+    </button>
+</section>
+
+<section class="checkout" id="checkoutSection">
+    <h2>📝 Biodata Pembeli</h2>
+
+    <form id="checkoutForm">
+
+        <label>Nama Lengkap</label>
+        <input type="text" id="buyerName"
+        placeholder="Masukkan nama lengkap" required>
+
+        <label>Nomor HP</label>
+        <input type="tel" id="buyerPhone"
+        placeholder="Masukkan nomor HP" required>
+
+        <label>Alamat Lengkap</label>
+        <textarea id="buyerAddress"
+        placeholder="Masukkan alamat pengiriman"
+        required></textarea>
+
+        <label>Catatan Pesanan</label>
+        <textarea id="buyerNote"
+        placeholder="Catatan tambahan (opsional)"></textarea>
+
+        <h3>Ringkasan Pembelian</h3>
+        <div id="checkoutSummary"></div>
+
+        <button type="submit" class="checkout-button">
+            Buat Pesanan
+        </button>
+    </form>
+</section>
+
+<section class="success" id="successSection">
+    <h2>🎉 Pesanan Berhasil Dibuat!</h2>
+    <p id="successMessage"></p>
+    <button onclick="location.reload()">
+        Kembali ke Beranda
+    </button>
+</section>
+
+<section id="ordersSection" class="cart-section">
+    <h2>📋 Data Pembeli SEMAI</h2>
+
+    <div id="ordersList">
+        Belum ada pesanan.
+    </div>
+</section>
+
+<footer>
+    <h2>🌱 SEMAI</h2>
+    <p>Tumbuh Bersama Petani</p>
+    <p>Marketplace Produk Pertanian Indonesia</p>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>

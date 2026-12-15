@@ -1,0 +1,480 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f9f2;
+    color: #263b2b;
+}
+
+header {
+    background: white;
+    padding: 18px 7%;
+    box-shadow: 0 2px 10px #00000010;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #238443;
+}
+
+.navbar input {
+    flex: 1;
+    max-width: 550px;
+    padding: 13px;
+    border: 1px solid #d6e5d4;
+    border-radius: 10px;
+    outline: none;
+}
+
+.cart-button {
+    background: #248746;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+#cartCount {
+    background: white;
+    color: #238443;
+    padding: 3px 7px;
+    border-radius: 50%;
+}
+
+.hero {
+    margin: 25px auto;
+    width: 90%;
+    min-height: 300px;
+    padding: 55px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #d8efce, #a8d99b);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #205c32;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #247b3e;
+    color: white;
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.category, .products, .cart-section,
+.checkout {
+    width: 90%;
+    margin: 35px auto;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.category-list button {
+    padding: 11px 22px;
+    border: 1px solid #b9d7b5;
+    background: white;
+    color: #287d42;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.category-list button:hover {
+    background: #247b3e;
+    color: white;
+}
+
+.products h2, .category h2,
+.cart-section h2, .checkout h2 {
+    color: #236d37;
+    margin-bottom: 20px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000010;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #00000015;
+}
+
+.product-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #238443;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.product-info button {
+    width: 100%;
+    background: #278747;
+    color: white;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.product-info button:hover,
+.checkout-button:hover {
+    background: #175b2d;
+}
+
+.cart-section, .checkout {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-button {
+    background: #ffe1e1;
+    color: #c62828;
+}
+
+.qty-button {
+    background: #e3f2df;
+    color: #23783a;
+}
+
+#cartTotal {
+    margin: 20px 0;
+    color: #247b3e;
+}
+
+.checkout label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.checkout input,
+.checkout textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4dfd2;
+    border-radius: 8px;
+    outline: none;
+}
+
+.checkout textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.checkout-button {
+    background: #258345;
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.success {
+    display: none;
+    width: 90%;
+    margin: 30px auto;
+    background: #e4f5e1;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.success button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #247b3e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #205e35;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+@media(max-width: 900px) {
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar input {
+        order: 3;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 30px 22px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-card img {
+        height: 125px;
+    }
+
+    .cart-section, .checkout {
+        padding: 18px;
+    }
+}
+
+/* ETALASE PRODUK SEMAI */
+
+.category {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.category h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.category-list button {
+    padding: 13px 23px;
+    border: 1px solid #b9d7b5;
+    background: #fafff8;
+    color: #237b3c;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.category-list button:hover {
+    background: #247b3e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ETALASE PRODUK SEMAI */
+.products {
+    padding: 35px 20px;
+    background: #f7fbf5;
+}
+
+.products h2 {
+    color: #246b3b;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #e5eee3;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    font-size: 17px;
+    color: #263b2b;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #e67e22;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-info button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 9px;
+    background: #278345;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.product-info button:hover {
+    background: #185f30;
+}
+
+@media (max-width: 768px) {
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ANIMASI EMOJI PERTANIAN SEMAI */
+
+.falling-emojis {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.falling-emojis span {
+    position: absolute;
+    top: -50px;
+    font-size: 25px;
+    opacity: 0.75;
+    animation: jatuh 12s linear infinite;
+}
+
+.falling-emojis span:nth-child(1)  { left: 5%; animation-duration: 12s; }
+.falling-emojis span:nth-child(2)  { left: 12%; animation-duration: 15s; animation-delay: 2s; }
+.falling-emojis span:nth-child(3)  { left: 20%; animation-duration: 13s; animation-delay: 4s; }
+.falling-emojis span:nth-child(4)  { left: 30%; animation-duration: 17s; animation-delay: 1s; }
+.falling-emojis span:nth-child(5)  { left: 40%; animation-duration: 14s; animation-delay: 3s; }
+.falling-emojis span:nth-child(6)  { left: 50%; animation-duration: 16s; animation-delay: 5s; }
+.falling-emojis span:nth-child(7)  { left: 60%; animation-duration: 12s; animation-delay: 2s; }
+.falling-emojis span:nth-child(8)  { left: 70%; animation-duration: 18s; animation-delay: 4s; }
+.falling-emojis span:nth-child(9)  { left: 80%; animation-duration: 14s; animation-delay: 1s; }
+.falling-emojis span:nth-child(10) { left: 90%; animation-duration: 16s; animation-delay: 3s; }
+.falling-emojis span:nth-child(11) { left: 25%; animation-duration: 19s; animation-delay: 6s; }
+.falling-emojis span:nth-child(12) { left: 85%; animation-duration: 13s; animation-delay: 5s; }
+.falling-emojis span:nth-child(13) { left: 15%; animation-duration: 17s; animation-delay: 7s; }
+.falling-emojis span:nth-child(14) { left: 65%; animation-duration: 15s; animation-delay: 8s; }
+.falling-emojis span:nth-child(15) { left: 95%; animation-duration: 18s; animation-delay: 6s; }
+
+@keyframes jatuh {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
